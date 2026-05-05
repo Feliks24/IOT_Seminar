@@ -1,0 +1,11 @@
+some-iot-and-security-papers
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+

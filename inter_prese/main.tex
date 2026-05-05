@@ -1,0 +1,132 @@
+\documentclass{beamer}
+
+
+\include{src/headers}
+
+\title{SCA on IoT Devices related to PQC}
+%\subtitle{Side-Channel Resilience: Attacks and Mitigation}
+\author{Feliks Vdovichenko}
+\date{06.05.2026}
+
+
+\begin{document}
+\molochset{progressbar=frametitle}
+
+\maketitle
+\molochset{sectionpage=none}
+
+%\begin{frame}
+%	\frametitle{Table of Contents}
+%	\tableofcontents
+%\end{frame}
+
+\begin{frame}
+	\frametitle{Crytography}
+	%So you know crypto, right?
+
+	\begin{figure}
+		\centering
+		\includegraphics[width=0.8\paperwidth]{src/crypto1.svg.png}
+	\end{figure}
+
+\end{frame}
+
+\begin{frame}
+	\frametitle{Post Quantum Crytography}
+	\begin{itemize}
+	\item Quantum computers are coming
+	\item Potential to break classical security
+	\item Search for quantum resistant algorithms
+	\end{itemize}
+\end{frame}
+
+\begin{frame}
+	\frametitle{NIST\cite{chen2016}}
+
+	\begin{figure}
+		\centering
+		\includegraphics[width=0.6\paperwidth]{src/nist2.png}
+	\end{figure}
+
+\end{frame}
+
+\begin{frame}
+	\frametitle{NIST\cite{regenscheid2024}}
+
+	\begin{figure}
+		\centering
+		\includegraphics[width=0.6\paperwidth]{src/nist3.png}
+	\end{figure}
+
+\end{frame}
+
+
+\begin{frame}
+	\frametitle{PQC and IoT}
+
+	\begin{figure}
+		\centering
+		\includegraphics[width=0.8\paperwidth]{src/iot.png}
+	\end{figure}
+
+	%So what happens when we standardize
+
+	%and what effect on IOT
+\end{frame}
+
+
+\begin{frame}
+	\frametitle{PQC and IoT}
+
+	\begin{itemize}
+	\item Move to PQC schemes
+	\item IoT also affected
+		\pause
+	\item performance limitations
+	\item leakage of information
+	\end{itemize}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Side Channel Attacks\cite{sim2020}}
+	\begin{figure}
+		\centering
+		\includegraphics[width=0.8\paperwidth]{src/power.png}
+	\end{figure}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Side Channel Attacks\cite{alifa}}
+	\begin{itemize}
+	\item Power Analysis
+	\item Electromagentic Emission Analysis
+	\item Timing Attacks
+	\end{itemize}
+\end{frame}
+
+
+\begin{frame}
+	\frametitle{Report Structure}
+	\begin{enumerate}
+	\item Introduction
+	\item PQC
+	\item IoT limitations
+	\item Side Channel Analysis
+	\item Mitigation
+	\end{enumerate}
+\end{frame}
+
+\molochset{sectionpage=progressbar}
+%\input{sections/HLI}
+
+%\input{sections/GPV}
+
+%\input{sections/falcon}
+
+
+\begin{frame}[allowframebreaks]
+	\nocite{*}
+	\printbibliography[heading=bibintoc, title={Some references}]
+\end{frame}
+
+\end{document}
